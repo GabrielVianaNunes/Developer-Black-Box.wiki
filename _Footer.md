@@ -1,0 +1,1 @@
+Developer Black Box · [Releases](https://github.com/GabrielVianaNunes/Developer-Black-Box/releases) · [Issues](https://github.com/GabrielVianaNunes/Developer-Black-Box/issues) · [README](https://github.com/GabrielVianaNunes/Developer-Black-Box#readme) · Free for noncommercial use (PolyForm Noncommercial 1.0.0)
